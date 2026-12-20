@@ -1,5 +1,4 @@
-Web aplikacija za porucivanje hrane iz restorana, prvi test push
-
+Poruchi je web aplikacija za onlajn poručivanje hrane. Korisnik pregleda meni sa jelima podeljenim po kategorijama, dodaje jela u korpu i menja količine. Porudžbinu šalje uz izbor plaćanja na kasi ili karticom. Nakon slanja dobija broj porudžbine, a sve prethodne porudžbine može da vidi na svom nalogu. Za poručivanje je potrebna registracija i prijava.
 Tehnologije
 React, Node.js/Express, MongoDB.
 
